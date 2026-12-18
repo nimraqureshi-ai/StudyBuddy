@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:name=".StudyBudyApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudyBudy">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudyBudy">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".ForgotPasswordActivity" />
+        <activity android:name=".ResetPasswordActivity" />
+        <activity android:name=".DashboardActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".OnboardingActivity" />
+        <activity android:name=".CourseListActivity" />
+        <activity android:name=".AddEditCourseActivity" />
+        <activity android:name=".CourseDetailActivity" />
+        <activity android:name=".TaskListActivity" />
+        <activity android:name=".AddEditTaskActivity" />
+        <activity android:name=".TaskDetailActivity" />
+        <activity android:name=".NoteListActivity" />
+        <activity android:name=".NoteEditorActivity" />
+        <activity android:name=".GroupListActivity" />
+        <activity android:name=".CreateGroupActivity" />
+        <activity android:name=".GroupDetailActivity" />
+        <activity android:name=".GroupChatActivity" />
+        <activity android:name=".SettingsActivity" />
+        <activity android:name=".AboutActivity" />
+        <activity android:name=".EditProfileActivity" />
+        <activity android:name=".ChangePasswordActivity" />
+        <activity android:name=".SearchResultsActivity" />
+
+        <activity android:name=".MainActivity" />
+
+    </application>
+
+</manifest>

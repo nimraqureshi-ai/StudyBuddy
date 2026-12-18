@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- REDESIGNED PREMIUM LIGHT PALETTE -->
+    <color name="primary">#5B5FEF</color>
+    <color name="primary_variant">#8490FF</color>
+    <color name="secondary">#8490FF</color>
+    <color name="background">#F7F8FC</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="text_primary">#20243A</color>
+    <color name="text_secondary">#858BA3</color>
+    <color name="border">#EAECF3</color>
+
+    <color name="success">#35B779</color>
+    <color name="warning">#F5A623</color>
+    <color name="error">#EF6262</color>
+
+    <!-- Soft Background Accents -->
+    <color name="soft_purple">#F0F0FF</color>
+    <color name="soft_blue">#EAF2FF</color>
+    <color name="soft_green">#E8F8F0</color>
+    <color name="soft_pink">#FFF0F5</color>
+    <color name="soft_yellow">#FFF7E5</color>
+
+    <!-- UI Component Colors -->
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="onSurface">#20243A</color>
+    <color name="outline">#EAECF3</color>
+
+    <!-- Module Specific (Mapped to Redesign) -->
+    <color name="accent_courses">#5B5FEF</color>
+    <color name="accent_tasks">#8490FF</color>
+    <color name="accent_notes">#F5A623</color>
+    <color name="accent_groups">#EF6262</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

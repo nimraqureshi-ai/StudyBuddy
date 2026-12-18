@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Palette -->
+    <color name="primary">#A5B4FC</color>
+    <color name="onPrimary">#1E1B4B</color>
+    <color name="background">#0F1117</color>
+    <color name="surface">#1A1D29</color>
+    <color name="onSurface">#E8EAF2</color>
+    <color name="text_primary">#E8EAF2</color>
+    <color name="textSecondary">#A0A6BC</color>
+    <color name="text_secondary">#A0A6BC</color>
+    <color name="border">#333850</color>
+    <color name="outline">#333850</color>
+    <color name="error">#FF8A80</color>
+
+    <!-- Module Accents (Dark) -->
+    <color name="accent_courses">#A5B4FC</color>
+    <color name="accent_tasks">#2DD4BF</color>
+    <color name="accent_notes">#FBBF24</color>
+    <color name="accent_groups">#F472B6</color>
+</resources>

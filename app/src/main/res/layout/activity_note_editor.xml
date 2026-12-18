@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationContentDescription="@string/navigate_back"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationIconTint="@color/text_primary"
+            app:title="@string/new_note"
+            app:titleTextAppearance="@style/TextAppearance.StudyBudy.Title" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding">
+
+            <EditText
+                android:id="@+id/etNoteTitle"
+                style="@style/TextAppearance.StudyBudy.Headline"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:hint="@string/note_title"
+                android:inputType="textCapSentences"
+                android:paddingVertical="8dp"
+                android:textSize="26sp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilCourse"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:hint="@string/module_1"
+                app:boxBackgroundColor="@color/surface"
+                app:boxCornerRadiusBottomEnd="@dimen/input_corner_radius"
+                app:boxCornerRadiusBottomStart="@dimen/input_corner_radius"
+                app:boxCornerRadiusTopEnd="@dimen/input_corner_radius"
+                app:boxCornerRadiusTopStart="@dimen/input_corner_radius">
+
+                <AutoCompleteTextView
+                    android:id="@+id/acCourse"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:padding="16dp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                style="@style/TextAppearance.StudyBudy.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/select_color"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/color1"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/bg_circle_tinted"
+                    android:backgroundTint="#A5B4FC"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_indigo"
+                    android:elevation="2dp"
+                    android:focusable="true" />
+
+                <View
+                    android:id="@+id/color2"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/bg_circle_tinted"
+                    android:backgroundTint="#2DD4BF"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_teal"
+                    android:elevation="2dp"
+                    android:focusable="true" />
+
+                <View
+                    android:id="@+id/color3"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/bg_circle_tinted"
+                    android:backgroundTint="#FBBF24"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_amber"
+                    android:elevation="2dp"
+                    android:focusable="true" />
+
+                <View
+                    android:id="@+id/color4"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/bg_circle_tinted"
+                    android:backgroundTint="#F472B6"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_pink"
+                    android:elevation="2dp"
+                    android:focusable="true" />
+
+                <View
+                    android:id="@+id/color5"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_circle_tinted"
+                    android:backgroundTint="@color/surface"
+                    android:clickable="true"
+                    android:contentDescription="@string/color_white"
+                    android:elevation="2dp"
+                    android:focusable="true" />
+
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/etNoteContent"
+                style="@style/TextAppearance.StudyBudy.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:background="@null"
+                android:gravity="top"
+                android:hint="@string/note_content"
+                android:inputType="textMultiLine"
+                android:lineSpacingExtra="4dp"
+                android:minLines="10"
+                android:textColor="@color/text_primary" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
