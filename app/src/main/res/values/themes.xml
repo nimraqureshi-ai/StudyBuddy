@@ -63,6 +63,11 @@
         <item name="android:textColor">@color/text_secondary</item>
     </style>
 
+    <style name="TextAppearance.StudyBudy.BottomTab" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
     <!-- Component Styles -->
     <style name="Widget.StudyBudy.Button" parent="Widget.Material3.Button">
         <item name="android:minHeight">@dimen/button_height</item>

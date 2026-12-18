@@ -213,4 +213,64 @@
     <string name="next">Next</string>
     <string name="get_started">Get Started</string>
     <string name="no_results">No results found for \"%1$s\"</string>
+
+    <!-- Navigation Drawer & Tabs -->
+    <string name="nav_open_drawer">Open navigation drawer</string>
+    <string name="nav_close_drawer">Close navigation drawer</string>
+    <string name="nav_section_account">Account &amp; App</string>
+
+    <!-- Menus (Options, Context, Popup) -->
+    <string name="action_search">Search</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_sort_name">Sort by Name</string>
+    <string name="action_sort_code">Sort by Code</string>
+    <string name="action_sort_due_date">Sort by Due Date</string>
+    <string name="action_sort_priority">Sort by Priority</string>
+    <string name="action_sort_date">Sort by Date</string>
+    <string name="action_sort_title">Sort by Title</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_clear_completed">Clear Completed</string>
+    <string name="action_toggle_layout">Grid / List View</string>
+    <string name="action_joined_only">Joined Only</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_view_details">View Details</string>
+    <string name="action_share">Share</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_set_reminder">Toggle Reminder</string>
+    <string name="action_more_options">More options</string>
+
+    <!-- Spinners & Confirmations & Toasts -->
+    <string name="no_course_selected">No Course</string>
+    <string name="delete_note">Delete Note</string>
+    <string name="delete_note_confirm">Are you sure you want to delete this note?</string>
+    <string name="clear_completed_title">Clear Completed Tasks</string>
+    <string name="clear_completed_confirm">Are you sure you want to delete all completed tasks?</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_message">Are you sure you want to log out?</string>
+    <string name="msg_data_refreshed">Data refreshed</string>
+    <string name="msg_course_saved">Course saved</string>
+    <string name="msg_course_deleted">Course deleted</string>
+    <string name="msg_course_duplicated">Course duplicated</string>
+    <string name="msg_task_saved">Task saved</string>
+    <string name="msg_task_deleted">Task deleted</string>
+    <string name="msg_task_duplicated">Task duplicated</string>
+    <string name="msg_completed_cleared">Cleared %1$d completed task(s)</string>
+    <string name="msg_no_completed_tasks">No completed tasks to clear</string>
+    <string name="msg_reminder_on">Reminder enabled</string>
+    <string name="msg_reminder_off">Reminder disabled</string>
+    <string name="msg_note_saved">Note saved</string>
+    <string name="msg_note_deleted">Note deleted</string>
+    <string name="msg_note_duplicated">Note duplicated</string>
+    <string name="msg_group_created">Study group created</string>
+    <string name="msg_group_joined">Joined %1$s</string>
+    <string name="msg_group_left">Left %1$s</string>
+    <string name="msg_validation_error">Please fill in all required fields</string>
+    <string name="msg_switched_grid">Switched to Grid view</string>
+    <string name="msg_switched_list">Switched to List view</string>
+    <string name="share_via">Share via</string>
+    <string name="copy_suffix">(Copy)</string>
+    <string name="sort_applied">Sorted: %1$s</string>
+    <string name="group_overview">Group overview</string>
+    <string name="msg_empty_message">Please enter a message</string>
 </resources>

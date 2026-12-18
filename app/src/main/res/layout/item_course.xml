@@ -29,6 +29,18 @@
             app:layout_constraintTop_toTopOf="parent"
             tools:text="CS401" />
 
+        <ImageButton
+            android:id="@+id/btnMore"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_more_options"
+            android:padding="6dp"
+            android:src="@drawable/ic_more_vert"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/text_secondary" />
+
         <TextView
             android:id="@+id/tvCourseName"
             style="@style/TextAppearance.StudyBudy.Title"

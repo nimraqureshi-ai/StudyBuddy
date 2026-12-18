@@ -23,39 +23,42 @@ The application follows a **Premium Modern Light Mode** visual identity built on
 *   **Centralized Overview:** Dynamic greetings and a motivational welcome card.
 *   **Status Badges:** Real-time counters showing the number of active courses, pending tasks, notes, and joined study groups.
 *   **Quick Actions:** Direct shortcuts to high-frequency tasks like "Add Course" or "New Note".
+*   **Tabbed Module View:** Integrated bottom-pinned `TabLayout` + `ViewPager2` hosting `CoursesFragment`, `TasksFragment`, `NotesFragment`, and `GroupsFragment` with swipe/tap switching and rotation state preservation.
+*   **Navigation Drawer:** `DrawerLayout` + `NavigationView` with user profile header, `ActionBarDrawerToggle`, back-press handling, and direct navigation to every module and account screen.
 *   **Global Search:** A unified search bar that aggregates matches from across all modules into a single, sectioned results view.
 
 ### 4. Courses (Indigo)
-*   **Academic Subject Management:** Track course codes, instructors, and credit hours.
+*   **Academic Subject Management:** Track course codes, instructors, credit hours (`ArrayAdapter` + `Spinner`), and semesters.
 *   **Visual Progress:** Progress bars for each course to monitor completion status.
+*   **Search, Sort & Menus:** Real-time SQLite search, sorting by name/code, long-press context menu (Edit/Delete), and three-dot card popup menu (View Details, Edit, Share, Duplicate, Delete).
 *   **Deep Integration:** Course detail views provide 1-tap access to all tasks and notes assigned to that specific subject.
 
 ### 5. Tasks & Deadlines (Teal)
-*   **Intelligent Tracking:** Filter tasks by "Pending", "Completed", or "Overdue".
-*    planetary scheduling via `MaterialDatePicker`.
-*   **Priority Ranking:** Color-coded priority indicators (High, Medium, Low) to help students focus on what matters most.
+*   **Intelligent Tracking:** Filter tasks by "All", "Pending", "Completed", or "Overdue" using SQLite queries, and clear completed tasks.
+*   **Date Scheduling:** Interactive due-date selection via `MaterialDatePicker` and course association via `Spinner`.
+*   **Priority Ranking:** Color-coded priority indicators (High, Medium, Low) and sorting by due date or priority.
+*   **Menus & Actions:** Long-press context menu (Mark Done/Pending, Edit, Delete) and card popup menu (View Details, Edit, Toggle Reminder, Share, Duplicate, Delete).
 
 ### 6. Study Notes (Amber)
-*   **Staggered Visuals:** A modern, non-linear grid layout for browsing notes.
-*   **Rich Note Editor:** Support for long-form content with a built-in color picker to categorize notes by importance or subject.
-*   **Instant Search:** High-performance filtering to find snippets of information instantly.
+*   **Flexible Layout:** Browse notes in a 2-column `StaggeredGridLayoutManager` or switch between Grid and List views via the options menu.
+*   **Rich Note Editor:** Support for long-form content, course linking via `Spinner`, and a built-in color picker rendered with contrast-aware cards.
+*   **Instant Search & Menus:** Real-time SQLite filtering, sorting by date or title, context menu (Edit/Delete), and card popup menu (Edit, Share, Duplicate, Delete).
 
 ### 7. Study Groups & Collaboration (Pink)
-*   **Community Learning:** Create or join public/private groups for subject-specific collaboration.
-*   **Tabbed Interface:** Separate views for Members, Shared Resources, and Group Discussions.
-*   **Simulated Group Chat:** A high-fidelity chat experience with tailored message bubbles and real-time timestamping.
+*   **Community Learning:** Create or join/leave public or private groups persisted in SQLite, with a "Joined Only" filter and name sorting.
+*   **Tabbed Interface:** Separate views for Members, Shared Resources, and Group Discussions, plus card popup menu actions.
+*   **Simulated Group Chat:** A SQLite-backed chat experience with tailored message bubbles and real-time timestamping.
 
 ### 8. Personalization & Settings
-*   **Profile Editor:** Customize personal details (Name, Phone) with persistent updates.
-*   **System Controls:** Direct toggle for Dark Mode (via `AppCompatDelegate`) and notification management.
+*   **Profile Editor:** Customize personal details (Name, Phone) with persistent updates reflected across the dashboard and navigation drawer header.
+*   **System Controls:** Direct toggle for Dark Mode (via `AppCompatDelegate`) and notification preferences.
 *   **About Section:** Version tracking and developer credits.
 
 ## 🛠️ Technical Implementation
-*   **Language:** 100% Kotlin
-*   **Architecture:** Repository Pattern with a focus on data separation.
-*   **Persistence:** JSON-based `SharedPreferences` storage ensures that all courses, tasks, and notes persist across app restarts without requiring a complex database for this demo version.
-*   **UI Stack:** ViewBinding, RecyclerView (with `ConcatAdapter`), ViewPager2, and Material 3 Components.
-*   **Build System:** Gradle 8.7+ with JVM Toolchain 11.
+*   **Language:** 100% Java + XML (Gradle Kotlin DSL)
+*   **Database & Persistence:** `SQLiteOpenHelper` (`DatabaseHelper`) managing `courses`, `tasks`, `notes`, `study_groups`, and `messages` tables with first-run sample data seeding, paired with `SharedPreferences` (`UserProfileStore` and app/session preferences).
+*   **UI Stack:** ViewBinding, custom `RecyclerView.Adapter`s (with click, long-click, and overflow interfaces), `ConcatAdapter`, `ArrayAdapter` + `Spinner`, `TabLayout` + `ViewPager2` with `FragmentStateAdapter`, `DrawerLayout` + `NavigationView`, Options/Context/Popup menus, and Material 3 Components.
+*   **Build System:** Gradle 9.3.1 (AGP 8.7.3) targeting `compileSdk`/`targetSdk` 35 (`minSdk` 24) with Java 11 compatibility.
 
 ---
-*Redesigned for a premium student experience.*
+*Redesigned and extended with Java, XML, SQLite, Fragments, and Material 3 navigation.*

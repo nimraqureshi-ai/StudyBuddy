@@ -37,10 +37,24 @@
             android:id="@+id/viewPriority"
             android:layout_width="10dp"
             android:layout_height="10dp"
+            android:layout_marginEnd="6dp"
             android:background="@drawable/bg_circle_tinted"
+            app:layout_constraintBottom_toBottomOf="@id/tvTaskTitle"
+            app:layout_constraintEnd_toStartOf="@id/btnMore"
+            app:layout_constraintTop_toTopOf="@id/tvTaskTitle" />
+
+        <ImageButton
+            android:id="@+id/btnMore"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_more_options"
+            android:padding="6dp"
+            android:src="@drawable/ic_more_vert"
+            app:layout_constraintBottom_toBottomOf="@id/tvTaskTitle"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="@id/tvTaskTitle"
-            app:layout_constraintBottom_toBottomOf="@id/tvTaskTitle" />
+            app:tint="@color/text_secondary" />
 
         <TextView
             android:id="@+id/tvCourseName"

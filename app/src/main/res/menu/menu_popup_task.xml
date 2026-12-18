@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_task_details"
+        android:title="@string/action_view_details" />
+    <item
+        android:id="@+id/popup_task_edit"
+        android:title="@string/action_edit" />
+    <item
+        android:id="@+id/popup_task_reminder"
+        android:title="@string/action_set_reminder" />
+    <item
+        android:id="@+id/popup_task_share"
+        android:title="@string/action_share" />
+    <item
+        android:id="@+id/popup_task_duplicate"
+        android:title="@string/action_duplicate" />
+    <item
+        android:id="@+id/popup_task_delete"
+        android:title="@string/delete" />
+</menu>

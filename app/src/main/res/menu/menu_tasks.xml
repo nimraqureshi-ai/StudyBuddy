@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_filter"
+        android:title="@string/action_filter"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_filter_all"
+                android:title="@string/filter_all" />
+            <item
+                android:id="@+id/action_filter_pending"
+                android:title="@string/filter_pending" />
+            <item
+                android:id="@+id/action_filter_completed"
+                android:title="@string/filter_completed" />
+            <item
+                android:id="@+id/action_filter_overdue"
+                android:title="@string/filter_overdue" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/action_sort_due_date"
+        android:title="@string/action_sort_due_date"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sort_priority"
+        android:title="@string/action_sort_priority"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_clear_completed"
+        android:title="@string/action_clear_completed"
+        app:showAsAction="never" />
+</menu>

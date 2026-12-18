@@ -45,26 +45,27 @@
                 android:paddingVertical="8dp"
                 android:textSize="26sp" />
 
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilCourse"
-                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
-                android:layout_width="match_parent"
+            <TextView
+                style="@style/TextAppearance.StudyBudy.Label"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="@string/module_1"
-                app:boxBackgroundColor="@color/surface"
-                app:boxCornerRadiusBottomEnd="@dimen/input_corner_radius"
-                app:boxCornerRadiusBottomStart="@dimen/input_corner_radius"
-                app:boxCornerRadiusTopEnd="@dimen/input_corner_radius"
-                app:boxCornerRadiusTopStart="@dimen/input_corner_radius">
+                android:layout_marginBottom="6dp"
+                android:text="@string/module_1"
+                android:textSize="13sp" />
 
-                <AutoCompleteTextView
-                    android:id="@+id/acCourse"
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_spinner_box"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp">
+
+                <Spinner
+                    android:id="@+id/spinnerCourse"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="none"
-                    android:padding="16dp" />
-            </com.google.android.material.textfield.TextInputLayout>
+                    android:layout_height="44dp" />
+            </FrameLayout>
 
             <TextView
                 style="@style/TextAppearance.StudyBudy.Label"

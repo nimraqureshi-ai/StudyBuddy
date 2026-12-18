@@ -80,26 +80,27 @@
                     android:inputType="textPersonName" />
             </com.google.android.material.textfield.TextInputLayout>
 
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/tilCredits"
-                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            <TextView
+                style="@style/TextAppearance.StudyBudy.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="@string/credit_hours"
+                android:textSize="13sp" />
+
+            <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="@dimen/spacing_medium"
-                android:hint="@string/credit_hours"
-                app:boxBackgroundColor="@color/surface"
-                app:boxCornerRadiusBottomEnd="@dimen/input_corner_radius"
-                app:boxCornerRadiusBottomStart="@dimen/input_corner_radius"
-                app:boxCornerRadiusTopEnd="@dimen/input_corner_radius"
-                app:boxCornerRadiusTopStart="@dimen/input_corner_radius">
+                android:background="@drawable/bg_spinner_box"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp">
 
-                <AutoCompleteTextView
-                    android:id="@+id/acCredits"
+                <Spinner
+                    android:id="@+id/spinnerCredits"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="none"
-                    android:padding="16dp" />
-            </com.google.android.material.textfield.TextInputLayout>
+                    android:layout_height="44dp" />
+            </FrameLayout>
 
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/tilSemester"

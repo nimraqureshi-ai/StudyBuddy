@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_sort_date"
+        android:title="@string/action_sort_date"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sort_title"
+        android:title="@string/action_sort_title"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_toggle_layout"
+        android:title="@string/action_toggle_layout"
+        app:showAsAction="never" />
+</menu>
